@@ -498,3 +498,19 @@ body.legal-body {
     transition: none;
   }
 }
+
+/* Centralização vertical somente na página inicial em telas desktop.
+   Em telas baixas ou com menus abertos, o conteúdo pode rolar normalmente. */
+@media (min-width: 768px) {
+  body:not(.legal-body) {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 2rem 1rem;
+  }
+
+  body:not(.legal-body) > .bio-wrapper {
+    width: 100%;
+  }
+}
