@@ -124,6 +124,12 @@ footer {
   opacity: 0.8;
 }
 
+.footer-company {
+  margin-top: 0.6rem;
+  font-size: inherit;
+  font-weight: 400;
+}
+
 /* Links legais */
 .legal-links {
   margin-top: 0.7rem;
